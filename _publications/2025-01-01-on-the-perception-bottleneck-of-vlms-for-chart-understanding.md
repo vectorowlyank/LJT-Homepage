@@ -11,6 +11,6 @@ citation: 'Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxia
 
 First author: Junteng Liu
 
-Authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
+Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
 
 GitHub code repository: [Vision4Chart](https://github.com/Vicent0205/Vision4Chart)
