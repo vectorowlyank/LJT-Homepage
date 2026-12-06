@@ -11,6 +11,6 @@ citation: 'Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. (2024). On the Univers
 
 First author: Junteng Liu
 
-Authors: Shiqi Chen, Yu Cheng, Junxian He
+Co-authors: Shiqi Chen, Yu Cheng, Junxian He
 
 GitHub code repository: [Universal_Truthfulness_Hyperplane](https://github.com/Vicent0205/Universal_Truthfulness_Hyperplane)
