@@ -37,13 +37,13 @@ I am a first-year PhD candidate at HKUST NLP Group. My research focuses on natur
 ## Publications
 
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). First author. Published on Arxiv.
-  - Authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He
+  - Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He
   - GitHub code repository available.
 - **On the Perception Bottleneck of VLMs for Chart Understanding** (2025). First author. Published on Arxiv.
-  - Authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
+  - Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
   - GitHub code repository: [Vision4Chart](https://github.com/Vicent0205/Vision4Chart)
 - **On the Universal Truthfulness Hyperplane Inside LLMs** (2024). First author. EMNLP 2024.
-  - Authors: Shiqi Chen, Yu Cheng, Junxian He
+  - Co-authors: Shiqi Chen, Yu Cheng, Junxian He
   - GitHub code repository: [Universal_Truthfulness_Hyperplane](https://github.com/Vicent0205/Universal_Truthfulness_Hyperplane)
 - **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024). ICML 2024.
   - Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
