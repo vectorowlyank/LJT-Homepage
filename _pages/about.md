@@ -19,7 +19,7 @@ Junteng Liu is a first-year PhD candidate at HKUST NLP Group. He graduated from 
 
 ## Academic Background
 
-- **Ph.D. in Computer Science (2024–Present)**, Hong Kong University of Science and Technology (HKUST), HKUST NLP Group. Supervisor: Professor Junxian He.
+- **Ph.D. in Computer Science (2024–Present)**, Hong Kong University of Science and Technology (HKUST), HKUST NLP Group, led by Professor Junxian He. Supervisor: Professor Junxian He.
 - **B.Eng. (2020–2024)**, Shanghai Jiao Tong University (SJTU). Graduated in June 2024. Professor Junxian He previously advised Junteng Liu during undergraduate studies at SJTU.
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University.
 
